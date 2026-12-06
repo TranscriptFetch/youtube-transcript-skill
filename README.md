@@ -39,7 +39,12 @@ The first time you ask for a transcript, the agent opens a TranscriptFetch page 
 
 ## Cost
 
-50 free credits every month, no card. 1 credit per caption transcript and per listing page; AI transcription of a video without captions is 1 credit per started 5 minutes of audio. Failed requests are free. Plans: [transcriptfetch.com/pricing](https://transcriptfetch.com/pricing?utm_source=github&utm_medium=skill&utm_campaign=youtube-transcript-skill).
+50 free credits when you sign up, no card. 1 credit per caption transcript and per listing page; AI transcription of a video without captions is 1 credit per started 5 minutes of audio. Failed requests are free. Plans: [transcriptfetch.com/pricing](https://transcriptfetch.com/pricing?utm_source=github&utm_medium=skill&utm_campaign=youtube-transcript-skill).
+
+## More
+
+- The API behind this skill: [YouTube transcript API](https://transcriptfetch.com/youtube-transcript-api?utm_source=github&utm_medium=skill&utm_campaign=youtube-transcript-skill)
+- In an MCP client, without a skill: [YouTube MCP server](https://transcriptfetch.com/youtube-mcp-server?utm_source=github&utm_medium=skill&utm_campaign=youtube-transcript-skill)
 
 ## Other platforms
 
