@@ -60,7 +60,7 @@ The user approves you in their browser on TranscriptFetch, where they are alread
 curl -s -X POST "$BASE/api/v2/transcripts/video" \
   -H "Authorization: Bearer $TRANSCRIPTFETCH_API_KEY" \
   -H "Content-Type: application/json" \
-  -d '{"video": "https://www.youtube.com/watch?v=dQw4w9WgXcQ", "mode": "captions"}'
+  -d '{"video": "dQw4w9WgXcQ", "mode": "captions"}'
 ```
 
 - `video`: a YouTube video URL (watch, youtu.be, Shorts or live) or an 11-character video id.
@@ -106,7 +106,7 @@ curl -s -X POST "$BASE/api/v2/transcripts/playlist" \
 curl -s -X POST "$BASE/api/v2/transcripts/batch" \
   -H "Authorization: Bearer $TRANSCRIPTFETCH_API_KEY" \
   -H "Content-Type: application/json" \
-  -d '{"video_ids": ["https://www.youtube.com/watch?v=dQw4w9WgXcQ", "jNQXAC9IVRw"], "mode": "captions"}'
+  -d '{"video_ids": ["dQw4w9WgXcQ", "jNQXAC9IVRw"], "mode": "captions"}'
 ```
 
 - Up to 50 entries per request (500 on the Mega and Scale plans). A request over the cap fails whole, before anything is charged.
